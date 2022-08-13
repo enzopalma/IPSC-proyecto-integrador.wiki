@@ -1,1 +1,3 @@
 # Actividad de Ética
+
+4) Por un lado la veterinaria es responsable porque no aclara como debía hacerse el trabajo, además no se pidió el consentimiento de los dueños de las mascotas para usar sus datos personales, a su vez fue demasiado arriesgado el proporcionarles datos sensibles a una veterinaria nueva. Por otra parte también cae responsabilidad en el desarrollador web ya que no mostró como sería el producto final y en el caso del servidor los datos no fueron encriptados.
