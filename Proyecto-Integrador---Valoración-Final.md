@@ -1,3 +1,5 @@
 # Actividad de Ética
-
-4) Por un lado la veterinaria es responsable porque no aclara como debía hacerse el trabajo, además no se pidió el consentimiento de los dueños de las mascotas para usar sus datos personales, a su vez fue demasiado arriesgado el proporcionarles datos sensibles a una veterinaria nueva. Por otra parte también cae responsabilidad en el desarrollador web ya que no mostró como sería el producto final y en el caso del servidor los datos no fueron encriptados.
+1) Efectivamente consideramos que se cometió un delito al revelar datos personales de los clientes sin su consentimiento.
+2) Se viola el articulo 5º de consentimiento y 10º del deber de confidencialidad incluidos en la ley 23326 de "PROTECCION DE LOS DATOS PERSONALES"
+3) Podemos  denunciarlos en la "Agencia de acceso a la información pública", a través del sitio www.argentina.gob.ar, por vulnerar el derecho al consentimiento previo a la manipulación y exposición de datos personales.
+4) Por un lado la veterinaria es responsable porque no aclara como debía hacerse el trabajo, además no se pidió el consentimiento de los dueños de las mascotas para usar sus datos personales. Por otra parte también cae responsabilidad en el desarrollador web ya que no mostró como sería el producto final y en el caso del servidor los datos no fueron encriptados.
